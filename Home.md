@@ -1,1 +1,1 @@
-Welcome to the architecture-decision-records wiki!
+Welcome to the Smartech architecture-decision-records!
