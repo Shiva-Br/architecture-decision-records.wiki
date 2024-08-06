@@ -1,5 +1,3 @@
-# Branching Strategy
-
 ## Context
 
 How do we want to organise work in branches and how should changes be released?
