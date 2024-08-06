@@ -1,1 +1,1 @@
-Welcome to the Smartech architecture-decision-records!
+# Welcome to the Smartech architecture-decision-records!
